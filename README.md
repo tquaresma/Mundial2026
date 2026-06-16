@@ -2,7 +2,6 @@
 
 Aplicação web para acompanhar o FIFA World Cup 2026 em tempo real — jogos, resultados, grupos, equipas, jogadores e eventos de jogo. Backend gerido pelo **Rayfin SDK** no **Microsoft Fabric**.
 
-**URL de produção:** `https://proud-flora-bc1bb11603-westeurope.webapp.fabricapps.net`
 
 ---
 
@@ -154,7 +153,7 @@ mundial2026/
 ### 1. Clonar e instalar dependências
 
 ```bash
-git clone <URL_DO_REPO>
+git clone https://github.com/tquaresma/Mundial2026
 cd mundial2026
 npm install
 ```
