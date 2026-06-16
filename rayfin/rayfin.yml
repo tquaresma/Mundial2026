@@ -1,0 +1,33 @@
+id: mundial2026
+name: Mundial 2026 Tracker
+version: 1.0.0
+services:
+  auth:
+    enabled: true
+    expiryInMinutes: 60
+    refreshToken:
+      lifetimeInDays: 7
+    scopes:
+      - read:data
+      - write:data
+    allowedRedirectUris:
+      - http://localhost:5173
+      - http://localhost:5173/auth/callback
+      - https://proud-flora-bc1bb11603-westeurope.webapp.fabricapps.net
+    fabric:
+      enabled: true
+    password:
+      enabled: false
+  data:
+    enabled: true
+    dialect: mssql
+  storage:
+    enabled: false
+  staticHosting:
+    enabled: true
+    root: .
+    folder: dist
+    buildCommand: npm run build
+    indexDocument: index.html
+  functions:
+    enabled: false
